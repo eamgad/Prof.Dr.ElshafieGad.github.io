@@ -25,7 +25,7 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.65 var(--body); }
 a { color: var(--accent); }
-a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+a:focus-visible, video:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
 header.bar { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
 .bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; }
@@ -42,9 +42,8 @@ h1 { font: 700 clamp(2rem, 4.6vw, 3rem)/1.12 var(--display); margin: 0 0 18px; t
 section { padding: 8px 0 24px; }
 .part { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 22px; margin: 0 0 22px; }
 .part .range { color: var(--accent); font-weight: 600; font-size: 1rem; letter-spacing: .02em; margin: 0 0 4px; }
-.part .meta { color: var(--muted); font-size: .9rem; margin: 0 0 16px; }
-.btn { display: inline-block; padding: 10px 18px; border-radius: 6px; background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 600; font-size: .95rem; border: 1.5px solid var(--accent); }
-.btn:hover { filter: brightness(1.1); }
+.part .meta { color: var(--muted); font-size: .9rem; margin: 0 0 14px; }
+video { width: 100%; max-height: 70vh; border-radius: 6px; background: #000; display: block; }
 .note { color: var(--muted); font-size: .95rem; margin: 0 0 22px; max-width: 66ch; }
 footer { border-top: 1px solid var(--line); margin-top: 16px; padding: 26px 0 40px; color: var(--muted); font-size: .92rem; }
 footer a { color: var(--muted); }
@@ -84,37 +83,49 @@ footer a { color: var(--muted); }
 
   <section>
     <div class="wrap">
-      <p class="note">The six parts are MP4 files, one per part, about 12 to 14 MB each. Download a part below, or open <a href="https://github.com/eamgad/Prof.Dr.ElshafieGad.github.io/releases/tag/kinetics-lecture-2027">the release page</a> for all six.</p>
+      <p class="note">The six parts are MP4 files, one per part, about 12 to 14 MB each. Play a part below; if your browser cannot play it, the player offers the file to download.</p>
 
       <article class="part">
         <p class="range">Part 1 · slides 1–10</p>
         <p class="meta">10 slides · 22:15 · MP4, 13.8 MB</p>
-        <a class="btn" href="https://github.com/eamgad/Prof.Dr.ElshafieGad.github.io/releases/download/kinetics-lecture-2027/kinetics-part-1.mp4">Download part 1</a>
+        <video controls preload="metadata" playsinline src="kinetics-part-1.mp4">
+          Your browser cannot play this video. <a href="kinetics-part-1.mp4" download="Kinetics of Thermal Decomposition Part 1.mp4">Download part 1</a>.
+        </video>
       </article>
       <article class="part">
         <p class="range">Part 2 · slides 11–19</p>
         <p class="meta">9 slides · 20:03 · MP4, 12.2 MB</p>
-        <a class="btn" href="https://github.com/eamgad/Prof.Dr.ElshafieGad.github.io/releases/download/kinetics-lecture-2027/kinetics-part-2.mp4">Download part 2</a>
+        <video controls preload="metadata" playsinline src="kinetics-part-2.mp4">
+          Your browser cannot play this video. <a href="kinetics-part-2.mp4" download="Kinetics of Thermal Decomposition Part 2.mp4">Download part 2</a>.
+        </video>
       </article>
       <article class="part">
         <p class="range">Part 3 · slides 20–28</p>
         <p class="meta">9 slides · 19:32 · MP4, 12.0 MB</p>
-        <a class="btn" href="https://github.com/eamgad/Prof.Dr.ElshafieGad.github.io/releases/download/kinetics-lecture-2027/kinetics-part-3.mp4">Download part 3</a>
+        <video controls preload="metadata" playsinline src="kinetics-part-3.mp4">
+          Your browser cannot play this video. <a href="kinetics-part-3.mp4" download="Kinetics of Thermal Decomposition Part 3.mp4">Download part 3</a>.
+        </video>
       </article>
       <article class="part">
         <p class="range">Part 4 · slides 29–38</p>
         <p class="meta">10 slides · 22:06 · MP4, 13.7 MB</p>
-        <a class="btn" href="https://github.com/eamgad/Prof.Dr.ElshafieGad.github.io/releases/download/kinetics-lecture-2027/kinetics-part-4.mp4">Download part 4</a>
+        <video controls preload="metadata" playsinline src="kinetics-part-4.mp4">
+          Your browser cannot play this video. <a href="kinetics-part-4.mp4" download="Kinetics of Thermal Decomposition Part 4.mp4">Download part 4</a>.
+        </video>
       </article>
       <article class="part">
         <p class="range">Part 5 · slides 39–46</p>
         <p class="meta">8 slides · 18:51 · MP4, 11.5 MB</p>
-        <a class="btn" href="https://github.com/eamgad/Prof.Dr.ElshafieGad.github.io/releases/download/kinetics-lecture-2027/kinetics-part-5.mp4">Download part 5</a>
+        <video controls preload="metadata" playsinline src="kinetics-part-5.mp4">
+          Your browser cannot play this video. <a href="kinetics-part-5.mp4" download="Kinetics of Thermal Decomposition Part 5.mp4">Download part 5</a>.
+        </video>
       </article>
       <article class="part">
         <p class="range">Part 6 · slides 47–55</p>
         <p class="meta">9 slides · 20:35 · MP4, 12.5 MB</p>
-        <a class="btn" href="https://github.com/eamgad/Prof.Dr.ElshafieGad.github.io/releases/download/kinetics-lecture-2027/kinetics-part-6.mp4">Download part 6</a>
+        <video controls preload="metadata" playsinline src="kinetics-part-6.mp4">
+          Your browser cannot play this video. <a href="kinetics-part-6.mp4" download="Kinetics of Thermal Decomposition Part 6.mp4">Download part 6</a>.
+        </video>
       </article>
     </div>
   </section>
