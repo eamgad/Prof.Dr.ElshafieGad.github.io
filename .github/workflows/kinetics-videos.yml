@@ -1,0 +1,46 @@
+name: Add kinetics lecture videos
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  add-videos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the six parts from the release
+        run: |
+          set -euo pipefail
+          mkdir -p kinetics-lectures
+          base="https://github.com/eamgad/Prof.Dr.ElshafieGad.github.io/releases/download/kinetics-lecture-2027"
+          for n in 1 2 3 4 5 6; do
+            curl -sSL --fail -o "kinetics-lectures/kinetics-part-$n.mp4" "$base/kinetics-part-$n.mp4"
+          done
+          ls -l kinetics-lectures
+
+      - name: Check every file against its expected size
+        run: |
+          set -euo pipefail
+          expected="13821486 12216313 11982891 13689567 11463997 12542141"
+          n=0
+          for size in $expected; do
+            n=$((n+1))
+            actual=$(stat -c %s "kinetics-lectures/kinetics-part-$n.mp4")
+            echo "part $n: $actual bytes"
+            if [ "$actual" != "$size" ]; then
+              echo "size mismatch for part $n"
+              exit 1
+            fi
+          done
+
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name "eamgad"
+          git config user.email "eamgad@users.noreply.github.com"
+          git add kinetics-lectures
+          git diff --cached --quiet || git commit -m "Add the six kinetics lecture videos to the site"
+          git push
