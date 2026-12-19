@@ -48,7 +48,8 @@ video { width: 100%; max-height: 70vh; border-radius: 6px; background: #000; dis
 footer { border-top: 1px solid var(--line); margin-top: 16px; padding: 26px 0 40px; color: var(--muted); font-size: .92rem; }
 footer a { color: var(--muted); }
 h2 { font: 600 clamp(1.35rem, 2.6vw, 1.8rem)/1.2 var(--display); margin: 0 0 12px; }
-.part .facts { margin: 0 0 18px; }
+.program p { max-width: 68ch; }
+.program .facts { margin: 0 0 18px; }
 .part p:last-child { margin-bottom: 0; }
 .btn { display: inline-block; background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 600; font-size: .98rem; padding: 12px 22px; border-radius: 8px; }
 .btn:hover { filter: brightness(1.08); }
@@ -88,7 +89,7 @@ h2 { font: 600 clamp(1.35rem, 2.6vw, 1.8rem)/1.2 var(--display); margin: 0 0 12p
 
   <section>
     <div class="wrap">
-      <article class="part">
+      <article class="part program">
         <h2>The program behind this lecture</h2>
         <p>Kinetic Models reads TGA data (temperature, mass and heating rate), works out the conversion, and fits it. It runs the single-rate model fits, Coats-Redfern, Wanjun, MKN and Tang, with the thermodynamic parameters at Tp, and the multi-rate methods the lecture sets out: KAS, FWO, Friedman and the iterative fit. Results come out as tables and charts, and the lecture PDF opens from inside the program.</p>
         <ul class="facts">
